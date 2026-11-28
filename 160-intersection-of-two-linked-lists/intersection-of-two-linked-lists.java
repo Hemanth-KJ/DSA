@@ -26,7 +26,6 @@ public class Solution {
 
             a = a.next;
         }
-
         return null;
     }
 }
